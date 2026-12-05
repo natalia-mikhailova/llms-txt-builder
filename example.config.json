@@ -1,0 +1,33 @@
+{
+  "siteName": "Acme B2B Cloud",
+  "positioning": "Enterprise data platform helping regulated B2B teams deploy compliant AI workflows.",
+  "fullFileUrl": "https://example.com/llms-full.txt",
+  "services": [
+    {
+      "title": "AI Platform Engineering",
+      "url": "https://example.com/services/ai-platform",
+      "description": "Production LLM orchestration, RAG pipelines, and enterprise guardrails."
+    }
+  ],
+  "industries": [
+    {
+      "title": "Financial Services",
+      "url": "https://example.com/industries/fintech",
+      "description": "SOC2 and GDPR-compliant data architectures."
+    }
+  ],
+  "caseStudies": [
+    {
+      "title": "Global Bank Search Modernization",
+      "url": "https://example.com/cases/bank-search",
+      "description": "Reduced query latency by 60% across 10M+ documents."
+    }
+  ],
+  "blogPosts": [
+    {
+      "title": "Designing Agent-Ready Web Architectures",
+      "url": "https://example.com/blog/agent-ready-web",
+      "description": "Practical guide to llms.txt, Schema.org, and RFC 8288 headers."
+    }
+  ]
+}
