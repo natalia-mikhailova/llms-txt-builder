@@ -1,0 +1,13 @@
+{
+  "name": "llms-txt-builder",
+  "version": "1.0.0",
+  "description": "Generate structured llms.txt (positioning, products, case studies) and llms-full.txt (blog & long-form) from a JSON config.",
+  "type": "module",
+  "scripts": {
+    "build": "node ./build.mjs example.config.json"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
